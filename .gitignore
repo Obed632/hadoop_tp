@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Potential HDFS data (if any)
+hdfs/
+hadoop-data/
+logs/
